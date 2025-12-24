@@ -36,7 +36,7 @@ ECPS uses **Machine Learning** to:
 
 ## 🎬 Demo
 
-📹 **Video Walkthrough**: [ECPS_DEMO.mp4](./ECPS_DEMO.mp4)
+📹 **Video Walkthrough**: *Available upon request*
 
 The demo showcases:
 - Training the ML model on historical data
@@ -179,9 +179,7 @@ ECPS/
 ├── past_data.csv        # Historical data for training
 ├── indata.csv           # New containers to assign locations
 ├── with pos.csv         # Output with assigned locations
-├── README.md            # Documentation
-├── video_script.md      # Demo walkthrough script
-└── ECPS_DEMO.mp4        # Demo video
+└── README.md            # Documentation
 ```
 
 ---
