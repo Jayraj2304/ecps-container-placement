@@ -36,7 +36,7 @@ ECPS uses **Machine Learning** to:
 
 ## 🎬 Demo
 
-📹 **Video Walkthrough**: *Available upon request*
+📹 **Video Walkthrough**: [Watch on YouTube](https://youtu.be/c240w8-EEH4)
 
 The demo showcases:
 - Training the ML model on historical data
